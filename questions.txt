@@ -1,13 +1,15 @@
-django introdu
-examples of another framework ,langu used inside
+django introduction
+what is framework
+examples of another framework ,language used inside the framework
 mvt,mvc
 directory structures-project level, app level
 middleware
 django workflow
-uvicorn, dafforn
-http,https difference,what is that
+ Daphne or Uvicorn
+what is http,https and difference
 static website, dynamic website and example
-csrf , csrf token and eg
+csrf , csrf token and example
 get request,post request
-how get form act, how post form act , difference
-what is context ,why do we need it
+how get form act, how post form act and difference
+python commands
+orm
