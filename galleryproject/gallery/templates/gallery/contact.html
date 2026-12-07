@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'gallery/style.css' %}">
+</head>
+<body>
+
+    <nav>
+        <a href="{% url 'gallery' %}">Gallery</a>
+        <a href="{% url 'contact' %}">Contact</a>
+    </nav>
+
+    <h1>Contact Me</h1>
+
+    <p>
+        Hello! Thank you for visiting my website.
+        Feel free to contact me. Have a wonderful day!
+    </p>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <p id="message"></p>
+
+    <script src="{% static 'gallery/script.js' %}"></script>
+
+</body>
+</html>

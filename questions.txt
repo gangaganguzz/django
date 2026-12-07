@@ -1,0 +1,13 @@
+django introdu
+examples of another framework ,langu used inside
+mvt,mvc
+directory structures-project level, app level
+middleware
+django workflow
+uvicorn, dafforn
+http,https difference,what is that
+static website, dynamic website and example
+csrf , csrf token and eg
+get request,post request
+how get form act, how post form act , difference
+what is context ,why do we need it
