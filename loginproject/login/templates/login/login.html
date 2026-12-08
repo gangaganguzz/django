@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+
+    <h1>Login Page</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Email:</label>
+        <input type="text" name="email" value="{{ email }}">
+
+        <span style="color: red;">
+            {{ email_error }}
+        </span>
+
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password">
+
+        <span style="color: red;">
+            {{ password_error }}
+        </span>
+
+        <br><br>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    {% if success_message %}
+        <h2 style="color: green;">
+            {{ success_message }}
+        </h2>
+    {% endif %}
+
+</body>
+</html>
