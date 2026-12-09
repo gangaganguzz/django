@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Form</title>
+</head>
+<body>
+
+    <h1>Add Movie</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Movie Name:</label>
+        <input type="text" name="name" required>
+
+        <br><br>
+
+        <label>Release Year:</label>
+        <input type="number" name="release_year" required>
+
+        <br><br>
+
+        <button type="submit">Save Movie</button>
+    </form>
+
+    <h3>{{ message }}</h3>
+
+</body>
+</html>
