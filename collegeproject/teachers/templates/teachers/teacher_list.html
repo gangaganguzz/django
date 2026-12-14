@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teachers</title>
+</head>
+<body>
+
+    <h1>{{ message }}</h1>
+
+    <h2>Teacher List</h2>
+
+    <ul>
+        {% for teacher in teachers %}
+            <li>{{ teacher }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="{% url 'home' %}">Home</a>
+
+</body>
+</html>
