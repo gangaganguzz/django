@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Visit Counter</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-5">
+
+        <div class="card shadow p-5 mx-auto text-center"
+             style="max-width: 500px;">
+
+            <h2 class="mb-3">Welcome, {{ request.user.username }}!</h2>
+
+            <p class="text-muted">
+                Welcome to your Visit Counter page.
+            </p>
+
+            <hr>
+
+            <h4 class="mb-3">Your Visit Count</h4>
+
+            <h1 class="text-primary display-1 fw-bold">
+                {{ count }}
+            </h1>
+
+            <p class="text-muted">
+                You have visited this page {{ count }} times.
+            </p>
+
+            <hr>
+
+            <form method="POST" action="{% url 'logout' %}">
+                {% csrf_token %}
+
+                <button type="submit" class="btn btn-danger w-100">
+                    Logout
+                </button>
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
