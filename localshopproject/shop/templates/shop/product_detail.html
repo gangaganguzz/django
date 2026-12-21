@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+</head>
+<body>
+
+    <h2>Product Details</h2>
+
+    <p><strong>Name:</strong> {{ product.name }}</p>
+    <p><strong>Description:</strong> {{ product.description }}</p>
+    <p><strong>Price:</strong> {{ product.price }}</p>
+
+    <a href="{% url 'download_pdf' product.pk %}">
+        <button>Download as PDF</button>
+    </a>
+
+    <a href="{% url 'send_email' product.pk %}">
+        <button>Send Product Info by Email</button>
+    </a>
+
+</body>
+</html>
